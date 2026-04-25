@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>PowerGym - Home</title>
+    <style>
+
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background-color: #f5f5f5;
+        }
+
+        /* ===== Navigation ===== */
+        nav {
+            background-color: #222;
+            padding: 15px 30px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            color: #e74c3c;
+            font-size: 22px;
+            font-weight: bold;
+        }
+
+        nav ul {
+            list-style: none;
+            margin: 0;
+            padding: 0;
+            display: flex;
+            gap: 25px;
+        }
+
+        nav ul li a {
+            color: white;
+            text-decoration: none;
+            font-size: 15px;
+        }
+
+        nav ul li a:hover { color: #e74c3c; }
+        nav ul li a.active { color: #e74c3c; font-weight: bold; }
+
+
+        /* ===== Hero ===== */
+        .hero {
+            background-color: #222;
+            color: white;
+            text-align: center;
+            padding: 70px 20px;
+        }
+
+        .hero h1 { font-size: 42px; margin-bottom: 12px; }
+        .hero h1 span { color: #e74c3c; }
+        .hero p { font-size: 16px; color: #aaa; margin-bottom: 28px; }
+
+        .hero a {
+            background-color: #e74c3c;
+            color: white;
+            padding: 12px 28px;
+            text-decoration: none;
+            border-radius: 6px;
+            font-size: 15px;
+            margin: 5px;
+            display: inline-block;
+        }
+
+        .hero a:hover { background-color: #c0392b; }
+
+        .hero a.outline {
+            background-color: transparent;
+            border: 2px solid #e74c3c;
+        }
+
+        .hero a.outline:hover { background-color: #e74c3c; }
+
+
+        /* ===== Stats ===== */
+        .stats {
+            display: flex;
+            justify-content: space-around;
+            background-color: #e74c3c;
+            padding: 22px;
+            text-align: center;
+        }
+
+        .stat h2 { color: white; font-size: 28px; margin: 0; }
+        .stat p  { color: #fde; font-size: 13px; margin: 4px 0 0; }
+
+
+        /* ===== Section ===== */
+        .section {
+            max-width: 900px;
+            margin: 50px auto;
+            padding: 0 20px;
+        }
+
+        .section h2 {
+            font-size: 24px;
+            color: #222;
+            border-bottom: 3px solid #e74c3c;
+            padding-bottom: 8px;
+            margin-bottom: 24px;
+        }
+
+
+        /* ===== Services Cards — Flexbox ===== */
+        .cards {
+            display: flex;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+
+        .card {
+            flex: 1;
+            min-width: 180px;
+            background-color: white;
+            border: 1px solid #ddd;
+            border-radius: 10px;
+            padding: 24px;
+            text-align: center;
+        }
+
+        .card:hover { border-color: #e74c3c; }
+        .card .icon { font-size: 36px; margin-bottom: 10px; }
+        .card h3 { font-size: 16px; color: #222; margin-bottom: 6px; }
+        .card p  { font-size: 13px; color: #777; }
+
+
+        /* ===== Why Us — Unordered List ===== */
+        .why-list {
+            list-style: none;
+            padding: 0;
+        }
+
+        .why-list li {
+            padding: 10px 0;
+            border-bottom: 1px solid #eee;
+            font-size: 15px;
+            color: #444;
+        }
+
+        .why-list li::before {
+            content: "✔ ";
+            color: #e74c3c;
+        }
+
+
+        /* ===== Footer ===== */
+        footer {
+            background-color: #222;
+            color: #aaa;
+            text-align: center;
+            padding: 20px;
+            font-size: 13px;
+            margin-top: 60px;
+        }
+
+        footer a { color: #e74c3c; text-decoration: none; margin: 0 6px; }
+        footer a:hover { text-decoration: underline; }
+
+    </style>
+</head>
+
+<body>
+
+    <!-- ===== Navigation ===== -->
+    <nav>
+        <div class="logo">⚡ PowerGym</div>
+        <ul>
+            <li><a href="index.html" class="active">Home</a></li>
+            <li><a href="schedule.html">Schedule</a></li>
+            <li><a href="trainers.html">Trainers</a></li>
+            <li><a href="membership.html">Join Now</a></li>
+        </ul>
+    </nav>
+
+    <!-- ===== Hero ===== -->
+    <div class="hero">
+        <h1>Train Hard. <span>Live Strong.</span></h1>
+        <p>Baghdad's premier fitness destination — open 7 days a week.</p>
+        <a href="membership.html">Join Now</a>
+        <a href="schedule.html" class="outline">View Schedule</a>
+    </div>
+
+    <!-- ===== Stats ===== -->
+    <div class="stats">
+        <div class="stat"><h2>500+</h2><p>Members</p></div>
+        <div class="stat"><h2>12</h2><p>Trainers</p></div>
+        <div class="stat"><h2>20+</h2><p>Classes / Week</p></div>
+        <div class="stat"><h2>5</h2><p>Years Open</p></div>
+    </div>
+
+    <!-- ===== Services ===== -->
+    <div class="section">
+        <h2>Our Services</h2>
+        <div class="cards">
+            <div class="card">
+                <div class="icon">🏋️</div>
+                <h3>Weight Training</h3>
+                <p>Full equipment room for all levels.</p>
+            </div>
+            <div class="card">
+                <div class="icon">🧘</div>
+                <h3>Yoga</h3>
+                <p>Relax your body and mind.</p>
+            </div>
+            <div class="card">
+                <div class="icon">🥊</div>
+                <h3>Boxing</h3>
+                <p>Learn technique and build strength.</p>
+            </div>
+            <div class="card">
+                <div class="icon">🚴</div>
+                <h3>Cycling</h3>
+                <p>Indoor cycling for cardio fitness.</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- ===== Why Us ===== -->
+    <div class="section">
+        <h2>Why Choose PowerGym?</h2>
+
+        <!-- Unordered List — Lecture 2 -->
+        <ul class="why-list">
+            <li>Modern equipment updated every year</li>
+            <li>Certified personal trainers available daily</li>
+            <li>Flexible membership plans for all budgets</li>
+            <li>Clean and comfortable environment</li>
+            <li>Open from 6:00 AM to 11:00 PM every day</li>
+            <li>Free parking for all members</li>
+        </ul>
+    </div>
+
+    <!-- ===== Footer ===== -->
+    <footer>
+        &copy; 2025 PowerGym &nbsp;|&nbsp;
+        <a href="index.html">Home</a>
+        <a href="schedule.html">Schedule</a>
+        <a href="trainers.html">Trainers</a>
+        <a href="membership.html">Join Now</a>
+    </footer>
+
+</body>
+</html>
